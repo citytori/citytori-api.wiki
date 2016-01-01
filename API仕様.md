@@ -49,13 +49,14 @@
   - パラメータ:
     - `id`:ルームID
 
-* `GET /api/ranks?userId=hoguhogu&roomId=hogehoge&resultTime=fugefuge&rankCount=foofoo%limitTime=hyo`
+* `GET /api/ranks?userId=hoguhogu&roomId=hogehoge&resultTime=fugefuge&rankCount=foofoo&rankSort=nyo&limitTime=hyo`
   - 概要: 対応するゲームモードのランキングを取得
   - パラメータ:
     - `userId`: ユーザID
     - `roomId`: ルームID
     - `resultTime`: 結果タイム
     - `rankCount`: 取得するランキングの個数(int)
+    - `rankSort`: 昇順，降順どちらで取得するか
     - `limitTime`: 指定した制限時間のランキングを取得(int)
 
 
