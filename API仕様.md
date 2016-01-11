@@ -29,6 +29,7 @@
     - `locationName`: 地名
     - `phonetic`: 地名の読み (ひらがな)
     - `userId`: ユーザID
+    - `isPass`: パスフラグ
   - レスポンス:
     - `nextStartWith`: 次に応えるべき単語の頭の文字 (お題)
     - `result`: 回答結果
